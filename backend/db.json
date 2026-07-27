@@ -1,0 +1,83 @@
+{
+  "clientes": [
+    {
+      "id": 1,
+      "nome": "João Silva",
+      "telefone": "(11) 98765-4321",
+      "endereco": "Rua das Flores, 123 - Centro",
+      "status": "ativo"
+    },
+    {
+      "id": 2,
+      "nome": "Maria Souza",
+      "telefone": "(11) 91234-5678",
+      "endereco": "Av. Principal, 456 - Jardins",
+      "status": "ativo"
+    },
+    {
+      "id": 3,
+      "nome": "Carlos Pereira",
+      "telefone": "(11) 99999-8888",
+      "endereco": "Rua Secundária, 789 - Vila Nova",
+      "status": "inativo"
+    }
+  ],
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Pizza Margherita",
+      "descricao": "Molho de tomate, mussarela de búfala e manjericão fresco.",
+      "preco": 45.90,
+      "categoria": "Pizzas",
+      "disponivel": true
+    },
+    {
+      "id": 2,
+      "nome": "Hambúrguer Artesanal",
+      "descricao": "Pão brioche, blend 180g, queijo prato e bacon crocante.",
+      "preco": 32.50,
+      "categoria": "Lanches",
+      "disponivel": true
+    },
+    {
+      "id": 3,
+      "nome": "Refrigerante Lata",
+      "descricao": "Lata 350ml (Diversos sabores).",
+      "preco": 6.00,
+      "categoria": "Bebidas",
+      "disponivel": true
+    },
+    {
+      "id": 4,
+      "nome": "Batata Frita Especial",
+      "descricao": "Porção 400g com cheddar e bacon.",
+      "preco": 28.00,
+      "categoria": "Acompanhamentos",
+      "disponivel": false
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "clienteId": 1,
+      "itens": [
+        { "produtoId": 1, "quantidade": 1, "precoUnitario": 45.90 },
+        { "produtoId": 3, "quantidade": 2, "precoUnitario": 6.00 }
+      ],
+      "total": 57.90,
+      "status": "Entregue",
+      "data": "2026-07-25T19:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "clienteId": 2,
+      "itens": [
+        { "produtoId": 2, "quantidade": 2, "precoUnitario": 32.50 },
+        { "produtoId": 4, "quantidade": 1, "precoUnitario": 28.00 }
+      ],
+      "total": 93.00,
+      "status": "Em Preparo",
+      "data": "2026-07-27T20:15:00.000Z"
+    }
+  ]
+}

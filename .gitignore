@@ -1,0 +1,11 @@
+# Dependências
+node_modules/
+package-lock.json
+
+# Configurações locais do VS Code (opcional compartilhar, mas boa prática ocultar)
+.vscode/
+
+# Logs e arquivos temporários
+*.log
+.DS_Store
+Thumbs.db

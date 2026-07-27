@@ -1,0 +1,19 @@
+{
+  "name": "sistema-delivery",
+  "version": "1.0.0",
+  "description": "Sistema de Delivery otimizado e reutilizável",
+  "scripts": {
+    "server": "json-server --watch backend/db.json --port 3000",
+    "start": "npm run server"
+  },
+  "keywords": [
+    "delivery",
+    "system",
+    "frontend"
+  ],
+  "author": "Sua Equipe",
+  "license": "ISC",
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}
